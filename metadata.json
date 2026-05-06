@@ -1,0 +1,11 @@
+{
+  "name": "Agroscan - Deteksi & Tracker Tanaman",
+  "description": "Alat bantu petani untuk mendeteksi kesehatan tanaman menggunakan AI, melacak jadwal perawatan, dan ensiklopedia penyakit tanaman.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "vision",
+    "scheduling"
+  ]
+}
